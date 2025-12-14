@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sender Side</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Encryption</h1>
+        <form action="/" method="POST" enctype="multipart/form-data">
+            <label>Upload Cover Image:</label>
+            <input type="file" name="cover_image" accept=".jpg, .jpeg, .png" required>
+            <label>Enter Secret Message (Optional):</label>
+            <textarea name="message"></textarea>
+            <label>Upload Document (Optional):</label>
+            <input type="file" name="document">
+            <label>Enter Password:</label>
+            <div class="password-container">
+                <input type="password" id="password" name="password" required>
+                <button type="button" class="show-password-btn" onclick="togglePassword()">SHOW</button>
+            </div>
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+    <script>
+        function togglePassword() {
+            var passwordField = document.getElementById("password");
+            var toggleButton = document.querySelector(".show-password-btn");
+            if (passwordField.type === "password") {
+                passwordField.type = "text";
+                toggleButton.textContent = "Hide Password";
+            } else {
+                passwordField.type = "password";
+                toggleButton.textContent = "Show Password";
+            }
+        }
+    </script>
+</body>
+</html>

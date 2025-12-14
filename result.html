@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sender Side </title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Encryption Successful</h1>
+        <p>Your encrypted files are stored in the <b>sender_files</b></p>
+        <a href="{{ url_for('download_file', filename='encoded_image.png') }}" download>Download Encrypted Image</a>
+        <a href="{{ url_for('download_file', filename='encoded_image_compressed.jpg') }}" download>Download Compressed Image</a>
+        <a href="{{ url_for('download_file', filename='encoded_image.hash') }}" download>Download Hash File</a>
+        <a href="/">Go Back</a>
+    </div>
+</body>
+</html>

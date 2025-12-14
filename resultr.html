@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Receiver Side</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styler.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Decryption Successful</h1>
+        <a href="{{ url_for('download_file', filename=decrypted_file) }}" download>Download Decrypted File</a>
+        <a href="/">Go Back</a>
+    </div>
+</body>
+</html>
